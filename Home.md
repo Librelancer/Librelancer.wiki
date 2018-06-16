@@ -1,1 +1,1 @@
-Welcome to the Librelancer wiki!
+See the website's wiki at https://wiki.librelancer.net/
