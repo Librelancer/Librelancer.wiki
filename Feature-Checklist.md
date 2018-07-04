@@ -3,7 +3,7 @@ These are things that need to be done before the next stable release
 ### Editor
 * Finish Collada Importer
 * Cmp Part Editor (part of ModelViewer)
-* Hardpoint Editor
+* ~Hardpoint Editor~
 
 
 ### Engine
